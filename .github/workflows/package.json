@@ -1,0 +1,16 @@
+{
+  "name": "packmate3",
+  "version": "1.0.0",
+  "description": "แอปคำนวณจำนวนขนมสำหรับการแพ็ก (PackMate3)",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "echo 'No build step needed'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  }
+}
