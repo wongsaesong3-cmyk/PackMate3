@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PackMate3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon">⚡</div>
+            <h1>PackMate3</h1>
+            <p class="subtitle">เครื่องคำนวณจำนวนขนมสำหรับแพ็ก</p>
+        </div>
+
+        <div class="card">
+            <div class="input-group">
+                <label for="bags">จำนวนถุง</label>
+                <div class="input-wrapper">
+                    <input type="number" id="bags" placeholder="กรอก 1 - 1,000" inputmode="numeric">
+                    <span class="unit">ถุง</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="itemsPerBag">จำนวนชิ้นต่อถุง</label>
+                <div class="input-wrapper">
+                    <input type="number" id="itemsPerBag" placeholder="กรอก 1 - 1,000" inputmode="numeric">
+                    <span class="unit">ชิ้น/ถุง</span>
+                </div>
+            </div>
+
+            <div id="errorBox" class="error-box hidden"></div>
+
+            <div class="button-group">
+                <button id="btnCalc" class="btn btn-primary">คำนวณ</button>
+                <button id="btnClear" class="btn btn-secondary">ล้างค่า</button>
+            </div>
+
+            <div class="result-box">
+                <span class="result-label">จำนวนขนมทั้งหมด</span>
+                <div id="resultValue" class="result-value">- ชิ้น</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
